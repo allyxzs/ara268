@@ -1,0 +1,46 @@
+{
+  "idosos": [
+    {
+      "nome": "Dona Vera (fictícia)",
+      "idade": 76,
+      "interesses": [
+        "música"
+      ],
+      "nivel_tech": 0,
+      "horarios": [
+        "manhã"
+      ],
+      "precisa_companhia": true
+    }
+  ],
+  "voluntarios": [
+    {
+      "nome": "Ana (fictícia)",
+      "interesses": [
+        "música"
+      ],
+      "horarios": [
+        "manhã"
+      ],
+      "ensina": [
+        "celular"
+      ]
+    }
+  ],
+  "aulas": [
+    {
+      "tema": "Primeiros toques no celular",
+      "nivel": 0,
+      "vagas": 8,
+      "inscritos": []
+    }
+  ],
+  "lembretes": [
+    {
+      "pessoa": "Dona Vera (fictícia)",
+      "texto": "aula de celular",
+      "em_dias": 1,
+      "tipo": "aula"
+    }
+  ]
+}
